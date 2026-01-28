@@ -1,0 +1,11 @@
+.idea/
+*.iml
+__pycache__/
+*.pyc
+build/
+dist/
+*.exe
+*.pkg
+*.zip
+*.pyz
+*.toc
